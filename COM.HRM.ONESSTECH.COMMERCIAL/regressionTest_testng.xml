@@ -1,0 +1,15 @@
+<suite name="Suite">
+<Groups>
+	<run>
+		<include name="RegressionTest" />
+	</run>
+</Groups>
+
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="Onesstech_IntegrationTesting.Dept_EmpList"/>
+      <class name="Onesstech_IntegrationTesting.Designation_EmpList"/>
+      <class name="Onesstech_IntegrationTesting.Roles_EmpList"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

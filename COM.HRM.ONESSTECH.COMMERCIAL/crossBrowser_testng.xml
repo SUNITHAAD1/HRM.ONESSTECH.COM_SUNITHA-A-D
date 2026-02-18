@@ -1,0 +1,21 @@
+<suite name="Suite" parallel="tests" thread-count="3">
+  <test thread-count="5" name="chrome">
+  	        <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="Onesstech_SmokeTesting.DashboardClick_Test"/>
+      <class name="Onesstech_SmokeTesting.EmployeeModuleTest"/>
+      <class name="Onesstech_SmokeTesting.NoticeBoardSmoke"/>
+      <class name="Onesstech_SmokeTesting.AttendanceTest"/>
+    </classes>
+  </test> 
+   <test  name="edge">
+  	        <parameter name="browser" value="edge"/>
+    <classes>
+      <class name="Onesstech_SmokeTesting.DashboardClick_Test"/>
+      <class name="Onesstech_SmokeTesting.EmployeeModuleTest"/>
+      <class name="Onesstech_SmokeTesting.NoticeBoardSmoke"/>
+      <class name="Onesstech_SmokeTesting.AttendanceTest"/>
+    </classes>
+  </test> <!-- Test -->
+  
+</suite> <!-- Suite -->

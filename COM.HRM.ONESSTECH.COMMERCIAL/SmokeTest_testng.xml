@@ -1,0 +1,17 @@
+<suite name="Suite">
+	<groups>
+	<run>
+		<include name="SmokeTest" />
+	</run>
+</groups>
+
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="Onesstech_SmokeTesting.PayrollSmokeTest"/>
+      <class name="Onesstech_SmokeTesting.EmployeeModuleTest"/>
+      <class name="Onesstech_SmokeTesting.NoticeBoardSmoke"/>
+      <class name="Onesstech_SmokeTesting.AttendanceTest"/>
+      <class name="Onesstech_SmokeTesting.DashboardClick_Test"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
